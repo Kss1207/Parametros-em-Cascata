@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\Parâmetros_em_Cascata.props" />
+</Project>

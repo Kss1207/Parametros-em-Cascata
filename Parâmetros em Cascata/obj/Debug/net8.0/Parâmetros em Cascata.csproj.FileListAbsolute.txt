@@ -1,0 +1,34 @@
+C:\@work\Parametros-em-Cascata\Parâmetros em Cascata\obj\Debug\net8.0\Parâmetros em Cascata.GeneratedMSBuildEditorConfig.editorconfig
+C:\@work\Parametros-em-Cascata\Parâmetros em Cascata\obj\Debug\net8.0\Parâmetros em Cascata.AssemblyInfoInputs.cache
+C:\@work\Parametros-em-Cascata\Parâmetros em Cascata\obj\Debug\net8.0\Parâmetros em Cascata.AssemblyInfo.cs
+C:\@work\Parametros-em-Cascata\Parâmetros em Cascata\obj\Debug\net8.0\Parâmetros em Cascata.csproj.CoreCompileInputs.cache
+C:\@work\Parametros-em-Cascata\Parâmetros em Cascata\obj\Debug\net8.0\Parâmetros_em_Cascata.MvcApplicationPartsAssemblyInfo.cache
+C:\@work\Parametros-em-Cascata\Parâmetros em Cascata\obj\Debug\net8.0\Parâmetros em Cascata.sourcelink.json
+C:\@work\Parametros-em-Cascata\Parâmetros em Cascata\bin\Debug\net8.0\appsettings.Development.json
+C:\@work\Parametros-em-Cascata\Parâmetros em Cascata\bin\Debug\net8.0\appsettings.json
+C:\@work\Parametros-em-Cascata\Parâmetros em Cascata\bin\Debug\net8.0\Parâmetros_em_Cascata.staticwebassets.runtime.json
+C:\@work\Parametros-em-Cascata\Parâmetros em Cascata\bin\Debug\net8.0\Parâmetros_em_Cascata.staticwebassets.endpoints.json
+C:\@work\Parametros-em-Cascata\Parâmetros em Cascata\bin\Debug\net8.0\Parâmetros_em_Cascata.exe
+C:\@work\Parametros-em-Cascata\Parâmetros em Cascata\bin\Debug\net8.0\Parâmetros_em_Cascata.deps.json
+C:\@work\Parametros-em-Cascata\Parâmetros em Cascata\bin\Debug\net8.0\Parâmetros_em_Cascata.runtimeconfig.json
+C:\@work\Parametros-em-Cascata\Parâmetros em Cascata\bin\Debug\net8.0\Parâmetros_em_Cascata.dll
+C:\@work\Parametros-em-Cascata\Parâmetros em Cascata\bin\Debug\net8.0\Parâmetros_em_Cascata.pdb
+C:\@work\Parametros-em-Cascata\Parâmetros em Cascata\obj\Debug\net8.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
+C:\@work\Parametros-em-Cascata\Parâmetros em Cascata\obj\Debug\net8.0\scopedcss\Components\Layout\NavMenu.razor.rz.scp.css
+C:\@work\Parametros-em-Cascata\Parâmetros em Cascata\obj\Debug\net8.0\scopedcss\bundle\Parâmetros_em_Cascata.styles.css
+C:\@work\Parametros-em-Cascata\Parâmetros em Cascata\obj\Debug\net8.0\scopedcss\projectbundle\Parâmetros_em_Cascata.bundle.scp.css
+C:\@work\Parametros-em-Cascata\Parâmetros em Cascata\obj\Debug\net8.0\staticwebassets.build.json
+C:\@work\Parametros-em-Cascata\Parâmetros em Cascata\obj\Debug\net8.0\staticwebassets.development.json
+C:\@work\Parametros-em-Cascata\Parâmetros em Cascata\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\@work\Parametros-em-Cascata\Parâmetros em Cascata\obj\Debug\net8.0\staticwebassets\msbuild.Parâmetros_em_Cascata.Microsoft.AspNetCore.StaticWebAssets.props
+C:\@work\Parametros-em-Cascata\Parâmetros em Cascata\obj\Debug\net8.0\staticwebassets\msbuild.Parâmetros_em_Cascata.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\@work\Parametros-em-Cascata\Parâmetros em Cascata\obj\Debug\net8.0\staticwebassets\msbuild.build.Parâmetros_em_Cascata.props
+C:\@work\Parametros-em-Cascata\Parâmetros em Cascata\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.Parâmetros_em_Cascata.props
+C:\@work\Parametros-em-Cascata\Parâmetros em Cascata\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.Parâmetros_em_Cascata.props
+C:\@work\Parametros-em-Cascata\Parâmetros em Cascata\obj\Debug\net8.0\staticwebassets.pack.json
+C:\@work\Parametros-em-Cascata\Parâmetros em Cascata\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\@work\Parametros-em-Cascata\Parâmetros em Cascata\obj\Debug\net8.0\Parâmetros_em_Cascata.dll
+C:\@work\Parametros-em-Cascata\Parâmetros em Cascata\obj\Debug\net8.0\refint\Parâmetros_em_Cascata.dll
+C:\@work\Parametros-em-Cascata\Parâmetros em Cascata\obj\Debug\net8.0\Parâmetros_em_Cascata.pdb
+C:\@work\Parametros-em-Cascata\Parâmetros em Cascata\obj\Debug\net8.0\Parâmetros em Cascata.genruntimeconfig.cache
+C:\@work\Parametros-em-Cascata\Parâmetros em Cascata\obj\Debug\net8.0\ref\Parâmetros_em_Cascata.dll

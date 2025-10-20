@@ -1,0 +1,45 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\@work\\Parametros-em-Cascata\\Parâmetros em Cascata\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\Parâmetros_em_Cascata.bundle.scp.css",
+      "PackagePath": "staticwebassets\\Parâmetros_em_Cascata.22ohv0cdlp.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\@work\\Parametros-em-Cascata\\Parâmetros em Cascata\\wwwroot\\app.css",
+      "PackagePath": "staticwebassets\\app.css"
+    },
+    {
+      "Id": "C:\\@work\\Parametros-em-Cascata\\Parâmetros em Cascata\\wwwroot\\bootstrap\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Id": "C:\\@work\\Parametros-em-Cascata\\Parâmetros em Cascata\\wwwroot\\bootstrap\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "C:\\@work\\Parametros-em-Cascata\\Parâmetros em Cascata\\wwwroot\\favicon.png",
+      "PackagePath": "staticwebassets\\favicon.png"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Parâmetros_em_Cascata.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.Parâmetros_em_Cascata.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.Parâmetros_em_Cascata.props",
+      "PackagePath": "build\\Parâmetros_em_Cascata.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.Parâmetros_em_Cascata.props",
+      "PackagePath": "buildMultiTargeting\\Parâmetros_em_Cascata.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.Parâmetros_em_Cascata.props",
+      "PackagePath": "buildTransitive\\Parâmetros_em_Cascata.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
